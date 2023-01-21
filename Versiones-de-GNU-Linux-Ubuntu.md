@@ -5,3 +5,6 @@
 ![image](https://user-images.githubusercontent.com/115791033/213888411-38b46820-5c7b-48fe-86a5-6164f11fc7c7.png)
 
 https://mm.tt/map/2567807469?t=Hp0vSmLQjv
+# Bbibliografía
+* http://www.ecured.cu/Anexo:Historia_de_las_versiones_de_Ubuntu
+* https://www.stackscale.com/es/blog/ubuntu/
